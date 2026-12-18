@@ -1,6 +1,6 @@
 #include <iostream>
 #include <string>
-#invlude <vector>
+#include <vector>
 
 using namespace std;
 int main( void )
