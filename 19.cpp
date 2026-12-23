@@ -5,6 +5,6 @@
 using namespace std;
 int main(void)
 {
-  cout << "endl" << endl;
+  cout << "main" << endl;
   return 0;
 }
