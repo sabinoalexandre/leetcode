@@ -2,7 +2,13 @@
 #include <vector>
 #include <string>
 
-
+class Solution
+{
+private:
+  Solution();
+public:
+calc(int);
+};
 
 using namespace std;
 int main( void )
