@@ -5,6 +5,7 @@
 using namespace std;
 int main( void )
 {
+  cout << "main" << edl;
   return 0;
 }
 
